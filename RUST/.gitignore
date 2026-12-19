@@ -1,0 +1,6 @@
+/target/
+/.tools/
+/dist/
+/data/
+/artifacts/
+*.log

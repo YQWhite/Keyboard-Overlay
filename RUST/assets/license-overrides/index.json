@@ -1,0 +1,79 @@
+[
+  {
+    "name": "clipboard-win",
+    "version": "5.4.3",
+    "file": "DoumanAsh-clipboard-win-ed27008ae5d1-Boost.txt",
+    "source": "https://raw.githubusercontent.com/DoumanAsh/clipboard-win/ed27008ae5d1f10cfbb266de039f0fb35fd05a56/LICENSE",
+    "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+  },
+  {
+    "name": "ecolor",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "eframe",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "egui",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "egui-winit",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "egui_glow",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "emath",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "epaint",
+    "version": "0.31.1",
+    "file": "emilk-egui-1669e52a7ccf-MIT.txt",
+    "source": "https://raw.githubusercontent.com/emilk/egui/1669e52a7ccfc3489c1b0999b9ed48894a0b3887/LICENSE-MIT",
+    "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c"
+  },
+  {
+    "name": "gl_generator",
+    "version": "0.14.0",
+    "file": "brendanzab-gl-rs-ea503e8d5fb6-Apache.txt",
+    "source": "https://raw.githubusercontent.com/brendanzab/gl-rs/ea503e8d5fb6d73c6030e6191ce738cd3bf3433e/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "name": "khronos_api",
+    "version": "3.1.0",
+    "file": "brendanzab-gl-rs-f150967b1c44-Apache.txt",
+    "source": "https://raw.githubusercontent.com/brendanzab/gl-rs/f150967b1c44ae888e6676f93f639ebc82771bdc/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "name": "profiling",
+    "version": "1.0.18",
+    "file": "aclysma-profiling-8271551172eb-MIT.txt",
+    "source": "https://raw.githubusercontent.com/aclysma/profiling/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT",
+    "sha256": "c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333"
+  }
+]

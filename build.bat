@@ -4,8 +4,6 @@ echo 开始打包项目...
 pyinstaller --noconfirm --onefile --windowed ^
   --add-data "index.html;." ^
   --add-data "config.html;." ^
-  --add-data "config.json;." ^
-  --add-data "stats.json;." ^
   --name "KeyboardOverlay" ^
   server.py
 

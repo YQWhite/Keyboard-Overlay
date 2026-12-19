@@ -1,0 +1,95 @@
+{
+  "scale": 1.7,
+  "autoHide": {
+    "enabled": true,
+    "compact": true,
+    "compactDir": "center",
+    "sessionCount": true
+  },
+  "groups": {
+    "example_1": {
+      "name": "Example 1",
+      "enabled": true,
+      "x": 20.0,
+      "y": 75.0,
+      "direction": "up",
+      "keys": [
+        {
+          "key": "W",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "A",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "S",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "D",
+          "color": "#55DEC3"
+        }
+      ]
+    },
+    "example_2": {
+      "name": "Example 2",
+      "enabled": true,
+      "x": 40.0,
+      "y": 75.0,
+      "direction": "up",
+      "keys": [
+        {
+          "key": "Q",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "E",
+          "color": "#55DEC3"
+        }
+      ]
+    },
+    "example_3": {
+      "name": "Example 3",
+      "enabled": true,
+      "x": 60.0,
+      "y": 75.0,
+      "direction": "up",
+      "keys": [
+        {
+          "key": "I",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "J",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "K",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "L",
+          "color": "#55DEC3"
+        }
+      ]
+    },
+    "example_4": {
+      "name": "Example 4",
+      "enabled": true,
+      "x": 80.0,
+      "y": 75.0,
+      "direction": "up",
+      "keys": [
+        {
+          "key": "U",
+          "color": "#55DEC3"
+        },
+        {
+          "key": "O",
+          "color": "#55DEC3"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# Runtime state, including legacy files (the synthetic test fixture is allowed).
+/config.json
+/stats.json
+data/
+stats.json
+*.bak
+*.tmp
+
+# Build and local tooling output.
+target/
+dist/
+artifacts/
+.tools/
+build/
+__pycache__/
+*.py[cod]
+*.log
+*.pdb
+*.spec
+.venv/
+.vs/
+.idea/
+
+# Private local configuration and credentials.
+.env
+.env.*
+!.env.example
+.cargo/credentials
+.cargo/credentials.toml
+credentials.json
+secrets.json
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_ed25519

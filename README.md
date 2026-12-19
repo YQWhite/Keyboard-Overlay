@@ -1,3 +1,9 @@
+> **最新版本：Keyloom 键流 1.0.4（Rust 原生版）**
+>
+> 新版源码、构建和使用说明见 [RUST/README.md](RUST/README.md)。Windows x64 用户请从 [Releases](https://github.com/YQWhite/Keyboard-Overlay/releases) 下载 Keyloom 便携包。
+>
+> 下文及根目录的 Python/HTML 文件为保留的旧版。运行配置和统计不再纳入版本控制；旧版缺少这些文件时使用源码内置默认值。新版支持手动导入旧布局。
+
 [English](README-en.md) | 简体中文
 
 # Keyboard-Overlay

@@ -1,3 +1,9 @@
+> **Current version: Keyloom 1.0.4 (native Rust application)**
+>
+> See [RUST/README.md](RUST/README.md) for current source, build and usage instructions. Windows x64 portable packages are available under [Releases](https://github.com/YQWhite/Keyboard-Overlay/releases).
+>
+> The Python/HTML files and the documentation below are retained for the legacy version. Runtime configuration and statistics are no longer tracked; the legacy application uses built-in defaults when these files are absent. Keyloom supports manual layout import.
+
 English | [简体中文](README.md)
 
 # Keyboard-Overlay
